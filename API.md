@@ -22,8 +22,30 @@ GET /api/breeds/{id}/info
 ## Пользователи
 ### Добавить пользователя   
 POST /api/users   
-![image](https://github.com/user-attachments/assets/00c89ca9-f835-40b5-a113-e1daeb6f2e81)
+![image](https://github.com/user-attachments/assets/2379b4ad-9725-4f38-a234-2a3338b61871)
 
+
+### Проверить данные пользователя 
+POST /api/users/{name}/{passwordHash}    
+![image](https://github.com/user-attachments/assets/cc2f2810-b31a-40bb-99de-b1ec5d04efea)
+![image](https://github.com/user-attachments/assets/ebc8ca8b-98c8-4ca0-aa41-27582234fba4)   
+ при верных данных пользователя выдаются его данные, при неверных данных пользователя сервер выдаст ошибку
+
+## Сделать пользователя админом
+PUT /api/users/toAdmin/{name}    
+![image](https://github.com/user-attachments/assets/68683ca3-721f-46d9-a04c-e4afb581007c)   
+
+## Сделать пользователя не админом
+PUT /api/users/toUser/{name}     
+![image](https://github.com/user-attachments/assets/93afebe0-6579-4584-8bb1-a49384b9ba3c)
+  
+## Добавить любимую породу
+PUT /api/users/addFavorite/{name}/{breedId}    
+![image](https://github.com/user-attachments/assets/6a845c49-9f14-4178-9331-1768f73b98fe)
+
+## Удалить любимую породу
+PUT /api/users/removeFavorite/{name}/{breedId}    
+![image](https://github.com/user-attachments/assets/e1414831-91e9-42dd-a38c-0efa3f2072da)
 
 ***
 ## События
