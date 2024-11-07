@@ -18,11 +18,65 @@ GET /api/breeds/{id}/info
 ![image](https://github.com/user-attachments/assets/e27e1505-8477-4569-94d8-06cc28f2d76c)   
 Если ничего не найдено - придёт пустой ответ
 
+### Фильтрация 
+GET /api/breeds/search    
+![image](https://github.com/user-attachments/assets/09336871-32b0-43af-b2fd-ce6f5319327f)    
+Для фильтрации указать необходимые параметры:    
+int indoorMin - минимум indoor,    
+int indoorMax - максимум indoor,    
+int adaptabilityMin - минимум adaptability,    
+int adaptabilityMax - максимум adaptability,    
+int affectionLevelMin - минимум affectionLevel,    
+int affectionLevelMax - максимум affectionLevel,    
+int childFriendlyMin - минимум childFriendly,    
+int childFriendlyMax - максимум childFriendly,    
+int dogFriendlyMin - минимум dogFriendly,    
+int dogFriendlyMax - максимум dogFriendly,    
+int energyLevelMin - минимум energyLevel,    
+int energyLevelMax - максимум energyLevel,    
+int groomingMin - минимум grooming,    
+int groomingMax - максимум grooming,    
+int healthIssuesMin - минимум healthIssues,    
+int healthIssuesMax - максимум healthIssues,    
+int intelligenceMin - минимум intelligence,    
+int intelligenceMax - максимум intelligence,    
+int sheddingLevelMin - минимум sheddingLevel,    
+int sheddingLevelMax - максимум sheddingLevel,    
+int socialNeedsMin - минимум socialNeeds,    
+int socialNeedsMax - максимум socialNeeds,    
+int strangerFriendlyMin - минимум strangerFriendly,    
+int strangerFriendlyMax - максимум strangerFriendly,    
+int vocalisationMin - минимум vocalisation,    
+int vocalisationMax - максимум vocalisation,    
+int experimentalMin - минимум experimental,    
+int experimentalMax - максимум experimental,    
+int hairlessMin - минимум hairless,    
+int hairlessMax - максимум hairless,    
+int naturalMin - минимум natural,    
+int naturalMax - максимум natural,    
+int rareMin - минимум rare,    
+int rareMax - максимум rare,    
+int rexMin - минимум rex,    
+int rexMax - максимум rex,    
+int suppressedTailMin - минимум suppressedTail,    
+int suppressedTailMax - максимум suppressedTail,    
+int shortLegsMin - минимум shortLegs,    
+int shortLegsMax - максимум shortLegs,    
+int hypoallergenicMin - минимум hypoallergenic,    
+int hypoallergenicMax - максимум hypoallergenic,    
+string[] countryCode -  список возможных кодов страны, порода должна соответствовать одному из кодов страны,    
+string[] origin - список возможных источников происхождения, порода должна соответствовать одному из источников,    
+string[] temperament - список темпераментов, которые должны быть у породы,    
+int weightMin - минимум weight,    
+int weightMax - максимум weight,    
+int lifeSpanMin - минимум lifeSpan,    
+int lifeSpanMax - максимум lifeSpan 
+
 ***
 ## Пользователи
 ### Добавить пользователя   
 POST /api/users   
-![image](https://github.com/user-attachments/assets/2379b4ad-9725-4f38-a234-2a3338b61871)
+![image](https://github.com/user-attachments/assets/2379b4ad-9725-4f38-a234-2a3338b61871)    
 
 
 ### Проверить данные пользователя 
