@@ -22,6 +22,7 @@ GET /api/breeds/{id}/info
 GET /api/breeds/search    
 ![image](https://github.com/user-attachments/assets/09336871-32b0-43af-b2fd-ce6f5319327f)    
 Для фильтрации указать необходимые параметры:    
+string partName - часть имени, которое ищется в имени породы,  
 int indoorMin - минимум indoor,    
 int indoorMax - максимум indoor,    
 int adaptabilityMin - минимум adaptability,    
