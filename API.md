@@ -76,7 +76,7 @@ int lifeSpanMax - максимум lifeSpan
 
 ### фильтрация через body 
 POST /api/breeds/bodySearch   
-
+![image](https://github.com/user-attachments/assets/acc0b4f5-1369-4a26-a733-ba69c52df6a5)
 
 формат тела запроса:   
 {   
