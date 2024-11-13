@@ -227,7 +227,8 @@ PUT /api/comments/like/{userId}/{breedId}/{commentId}
 ### убрать лайк
 PUT /api/comments/remove-like/{userId}/{breedId}/{commentId}  
 
-![image](https://github.com/user-attachments/assets/279788a9-8881-4490-b6fa-1c0193e86e0b)
+![image](https://github.com/user-attachments/assets/7b59f3a8-bc39-478d-b1eb-b5c9117fa63d)
+
 ![image](https://github.com/user-attachments/assets/bb94df09-03a9-4b3c-8c31-10c013012309)
 
 
