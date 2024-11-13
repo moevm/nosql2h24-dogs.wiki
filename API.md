@@ -203,7 +203,7 @@ DELETE /api/events/{id}
 ***
 ## Комментарии
 ### Добавление комментария
-POST /api/
+POST /api/comments
 
 ![image](https://github.com/user-attachments/assets/ec915308-5cf3-4d1e-908c-2a94bcb648a9)
 ![image](https://github.com/user-attachments/assets/29ce8ce7-944b-41d0-acc6-8e39a21f7dc9)
@@ -216,3 +216,24 @@ POST /api/
     "parentCommentId":"-204672733" - id комментария-родителя. Если нет родителя, то не надо указывать  
 }   
 возвращает id, который присвоен добавленному комментария (или null, если не удалось добавить комментарий)
+
+### Добавить лайк
+PUT /api/comments/like/{userId}/{breedId}/{commentId}  
+![image](https://github.com/user-attachments/assets/07404a45-852c-42ec-a501-063932878f80)
+![image](https://github.com/user-attachments/assets/53d596f2-9f69-4f40-91f3-8da1cdee61b2)
+
+Вернёт статус 200, если всё хорошо, и 404, если что-то не получилось
+
+### убрать лайк
+PUT /api/comments/remove-like/{userId}/{breedId}/{commentId}  
+
+![image](https://github.com/user-attachments/assets/279788a9-8881-4490-b6fa-1c0193e86e0b)
+![image](https://github.com/user-attachments/assets/bb94df09-03a9-4b3c-8c31-10c013012309)
+
+
+Вернёт статус 200, если всё хорошо, и 404, если что-то не получилось
+
+В events всё записывается автоматически   
+![image](https://github.com/user-attachments/assets/99b28005-98d0-4968-8ada-4e7aa76399d4)
+![image](https://github.com/user-attachments/assets/d0e531aa-8239-4ca5-a153-3e8de7db69b2)
+
