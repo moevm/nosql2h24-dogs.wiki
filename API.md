@@ -200,3 +200,19 @@ POST /api/events
 DELETE /api/events/{id}  
 ![image](https://github.com/user-attachments/assets/a099eee6-cb0b-4142-bbd6-e8792a273998)
 
+***
+## Комментарии
+### Добавление комментария
+POST /api/
+
+![image](https://github.com/user-attachments/assets/ec915308-5cf3-4d1e-908c-2a94bcb648a9)
+![image](https://github.com/user-attachments/assets/29ce8ce7-944b-41d0-acc6-8e39a21f7dc9)
+![image](https://github.com/user-attachments/assets/e9c3bf66-c4ad-4240-8e50-5bf8d85a8cd2)
+
+{   
+    "userId":"Sasha", - id автора комментария   
+    "breedId":"abob", - id породы, к которой нужно добавить комментарий    
+    "text":"reply from postman", - текст комментария   
+    "parentCommentId":"-204672733" - id комментария-родителя. Если нет родителя, то не надо указывать  
+}   
+возвращает id, который присвоен добавленному комментария (или null, если не удалось добавить комментарий)
