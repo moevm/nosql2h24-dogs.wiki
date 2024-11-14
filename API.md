@@ -238,3 +238,286 @@ PUT /api/comments/remove-like/{userId}/{breedId}/{commentId}
 ![image](https://github.com/user-attachments/assets/99b28005-98d0-4968-8ada-4e7aa76399d4)
 ![image](https://github.com/user-attachments/assets/d0e531aa-8239-4ca5-a153-3e8de7db69b2)
 
+***
+## импорт и экспорт
+### импорт
+
+POST /api/import   
+В теле json в формате
+{    
+ "breeds": [{...}, {...}]    
+ "users": [{...}, {...}]    
+ "events": [{...}, {...}]    
+}
+Приходит ответ 200, если всё хорошо    
+
+![image](https://github.com/user-attachments/assets/397cfe3b-1103-4e78-b27d-ca27b07c0b9d)
+ВАЖНО: пример можно получить с помощью экпорта - выхход на экспорте = входу на импорте
+Пример запроса: 
+{
+    "breeds": [
+        {
+            "id": "abys",
+            "weight_min": 3,
+            "weight_max": 5,
+            "name": "Abyssinian",
+            "cfa_url": "http://cfa.org/Breeds/BreedsAB/Abyssinian.aspx",
+            "vetstreet_url": "http://www.vetstreet.com/cats/abyssinian",
+            "vcahospitals_url": "https://vcahospitals.com/know-your-pet/cat-breeds/abyssinian",
+            "temperament": [
+                "Active",
+                "Independent",
+                "Intelligent",
+                "Energetic",
+                "Gentle"
+            ],
+            "origin": "Egypt",
+            "country_codes": "EG",
+            "country_code": "EG",
+            "description": "The Abyssinian is easy to care for, and a joy to have in your home. They’re affectionate cats and love both people and other animals.",
+            "life_span_min": 14,
+            "life_span_max": 15,
+            "indoor": 0,
+            "lap": 1,
+            "alt_names": "",
+            "adaptability": 5,
+            "affection_level": 5,
+            "child_friendly": 3,
+            "dog_friendly": 4,
+            "energy_level": 5,
+            "grooming": 1,
+            "health_issues": 2,
+            "intelligence": 5,
+            "shedding_level": 2,
+            "social_needs": 5,
+            "stranger_friendly": 5,
+            "vocalisation": 1,
+            "experimental": 0,
+            "hairless": 0,
+            "natural": 1,
+            "rare": 0,
+            "rex": 0,
+            "suppressed_tail": 0,
+            "short_legs": 0,
+            "wikipedia_url": "https://en.wikipedia.org/wiki/Abyssinian_(cat)",
+            "hypoallergenic": 0,
+            "reference_image_id": "0XYvRd7oD",
+            "comments": [
+                {
+                    "id": "-1225459482",
+                    "author": "1",
+                    "parent_comment_id": "Sasha",
+                    "date": "2024-11-14T09:17:07.722+00:00",
+                    "text": "My favorite!"
+                }
+            ]
+        },
+        {
+            "id": "aege",
+            "weight_min": 3,
+            "weight_max": 5,
+            "name": "Aegean",
+            "cfa_url": null,
+            "vetstreet_url": "http://www.vetstreet.com/cats/aegean-cat",
+            "vcahospitals_url": null,
+            "temperament": [
+                "Social",
+                "Active",
+                "Playful",
+                "Intelligent",
+                "Affectionate"
+            ],
+            "origin": "Greece",
+            "country_codes": "GR",
+            "country_code": "GR",
+            "description": "Native to the Greek islands known as the Cyclades in the Aegean Sea, these are natural cats, meaning they developed without humans getting involved in their breeding. As a breed, Aegean Cats are rare, although they are numerous on their home islands. They are generally friendly toward people and can be excellent cats for families with children.",
+            "life_span_min": 9,
+            "life_span_max": 12,
+            "indoor": 0,
+            "lap": 0,
+            "alt_names": "",
+            "adaptability": 5,
+            "affection_level": 4,
+            "child_friendly": 4,
+            "dog_friendly": 4,
+            "energy_level": 3,
+            "grooming": 3,
+            "health_issues": 1,
+            "intelligence": 3,
+            "shedding_level": 3,
+            "social_needs": 4,
+            "stranger_friendly": 4,
+            "vocalisation": 3,
+            "experimental": 0,
+            "hairless": 0,
+            "natural": 0,
+            "rare": 0,
+            "rex": 0,
+            "suppressed_tail": 0,
+            "short_legs": 0,
+            "wikipedia_url": "https://en.wikipedia.org/wiki/Aegean_cat",
+            "hypoallergenic": 0,
+            "reference_image_id": "ozEvzdVM-",
+            "comments": null
+        },
+        {
+            "id": "abob",
+            "weight_min": 3,
+            "weight_max": 7,
+            "name": "American Bobtail",
+            "cfa_url": "http://cfa.org/Breeds/BreedsAB/AmericanBobtail.aspx",
+            "vetstreet_url": "http://www.vetstreet.com/cats/american-bobtail",
+            "vcahospitals_url": "https://vcahospitals.com/know-your-pet/cat-breeds/american-bobtail",
+            "temperament": [
+                "Sensitive",
+                "Playful",
+                "Intelligent",
+                "Interactive",
+                "Lively"
+            ],
+            "origin": "United States",
+            "country_codes": "US",
+            "country_code": "US",
+            "description": "American Bobtails are loving and incredibly intelligent cats possessing a distinctive wild appearance. They are extremely interactive cats that bond with their human family with great devotion.",
+            "life_span_min": 11,
+            "life_span_max": 15,
+            "indoor": 0,
+            "lap": 1,
+            "alt_names": "",
+            "adaptability": 5,
+            "affection_level": 5,
+            "child_friendly": 4,
+            "dog_friendly": 5,
+            "energy_level": 3,
+            "grooming": 1,
+            "health_issues": 1,
+            "intelligence": 5,
+            "shedding_level": 3,
+            "social_needs": 3,
+            "stranger_friendly": 3,
+            "vocalisation": 3,
+            "experimental": 0,
+            "hairless": 0,
+            "natural": 0,
+            "rare": 0,
+            "rex": 0,
+            "suppressed_tail": 1,
+            "short_legs": 0,
+            "wikipedia_url": "https://en.wikipedia.org/wiki/American_Bobtail",
+            "hypoallergenic": 0,
+            "reference_image_id": "hBXicehMA",
+            "comments": [
+                {
+                    "id": "-458483531",
+                    "author": "Sasha",
+                    "date": "2024-11-14T09:17:08.490+00:00",
+                    "text": "my comment"
+                }
+            ]
+        },
+        {
+            "id": "acur",
+            "weight_min": 2,
+            "weight_max": 5,
+            "name": "American Curl",
+            "cfa_url": "http://cfa.org/Breeds/BreedsAB/AmericanCurl.aspx",
+            "vetstreet_url": "http://www.vetstreet.com/cats/american-curl",
+            "vcahospitals_url": "https://vcahospitals.com/know-your-pet/cat-breeds/american-curl",
+            "temperament": [
+                "Social",
+                "Curious",
+                "Playful",
+                "Intelligent",
+                "Interactive",
+                "Lively",
+                "Affectionate"
+            ],
+            "origin": "United States",
+            "country_codes": "US",
+            "country_code": "US",
+            "description": "Distinguished by truly unique ears that curl back in a graceful arc, offering an alert, perky, happily surprised expression, they cause people to break out into a big smile when viewing their first Curl. Curls are very people-oriented, faithful, affectionate soulmates, adjusting remarkably fast to other pets, children, and new situations.",
+            "life_span_min": 12,
+            "life_span_max": 16,
+            "indoor": 0,
+            "lap": 1,
+            "alt_names": "",
+            "adaptability": 5,
+            "affection_level": 5,
+            "child_friendly": 4,
+            "dog_friendly": 5,
+            "energy_level": 3,
+            "grooming": 2,
+            "health_issues": 1,
+            "intelligence": 3,
+            "shedding_level": 3,
+            "social_needs": 3,
+            "stranger_friendly": 3,
+            "vocalisation": 3,
+            "experimental": 0,
+            "hairless": 0,
+            "natural": 0,
+            "rare": 0,
+            "rex": 0,
+            "suppressed_tail": 0,
+            "short_legs": 0,
+            "wikipedia_url": "https://en.wikipedia.org/wiki/American_Curl",
+            "hypoallergenic": 0,
+            "reference_image_id": "xnsqonbjW",
+            "comments": null
+        }
+    ],
+    "users": [
+        {
+            "name": "Sasha",
+            "age": 21,
+            "passwordHash": "111111",
+            "image": "image1",
+            "creationDate": "2024-11-11T14:47:34.305+00:00",
+            "lastDate": "2024-11-11T14:47:34.305+00:00",
+            "favorites": [],
+            "admin": false
+        },
+        {
+            "name": "Margo",
+            "age": 21,
+            "passwordHash": "222222",
+            "image": "image2",
+            "creationDate": "2024-11-11T14:47:34.358+00:00",
+            "lastDate": "2024-11-11T14:47:34.358+00:00",
+            "favorites": [],
+            "admin": true
+        },
+        {
+            "name": "Karim",
+            "age": 21,
+            "passwordHash": "222222",
+            "image": "image3",
+            "creationDate": "2024-11-11T14:47:34.361+00:00",
+            "lastDate": "2024-11-11T14:47:34.361+00:00",
+            "favorites": [],
+            "admin": true
+        }
+    ],
+    "events": [
+        {
+            "id": "67321906a3e83668ef9926f7",
+            "userId": "Sasha",
+            "breedId": "abys",
+            "type": "LIKE",
+            "date": "2024-11-11T14:47:34.770+00:00"
+        },
+        {
+            "id": "67321906a3e83668ef9926f8",
+            "userId": "Sasha",
+            "breedId": "abys",
+            "type": "COMMENT",
+            "date": "2024-11-11T14:47:34.770+00:00"
+        }
+    ]
+}
+
+### экспорт
+
+GET /api/export
+![image](https://github.com/user-attachments/assets/5c38559f-ad0c-47cd-a4e3-151be0e63ef1) 
+пример ответа выше в экспорте     
