@@ -161,7 +161,7 @@ POST /api/users
 
 
 ### Проверить данные пользователя 
-POST /api/users/{name}/{passwordHash}    
+GET /api/users/{name}/{passwordHash}    
 ![image](https://github.com/user-attachments/assets/cc2f2810-b31a-40bb-99de-b1ec5d04efea)
 ![image](https://github.com/user-attachments/assets/ebc8ca8b-98c8-4ca0-aa41-27582234fba4)   
  при верных данных пользователя выдаются его данные, при неверных данных пользователя сервер выдаст ошибку
