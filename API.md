@@ -88,7 +88,7 @@ POST /api/breeds/bodySearch
     "filter_country_codes": []    - коды стран, в которые должна входить порода (необязательный элемент. Если список пустой - считается, что фильтр не применён.)    
 }   
 
-пример запроса:    
+пример тела запроса:    
 {
     "part_name":"a",
     "filter_number": [
@@ -151,8 +151,11 @@ POST /api/breeds/bodySearch
             "value": "EG"
         }
     ]
-}
-
+}      
+### Поиск с фильтрами и пагинацией
+POST /api/breeds/bodySearch/{breedsPerPages}/{pageNumber}    
+![image](https://github.com/user-attachments/assets/369d3262-8493-4b58-b65f-cb7963b01e43)   
+пример тела запроса есть выше
 ***
 ## Пользователи
 ### Добавить пользователя   
