@@ -156,6 +156,17 @@ POST /api/breeds/bodySearch
 POST /api/breeds/bodySearch/{breedsPerPages}/{pageNumber}    
 ![image](https://github.com/user-attachments/assets/369d3262-8493-4b58-b65f-cb7963b01e43)   
 пример тела запроса есть выше
+      
+### Запрос количества страниц для пагинации
+POST /api/breeds/bodySearch/{breedsPerPages}   
+![image](https://github.com/user-attachments/assets/695e8a9f-67d0-4058-9606-b9dab87e21aa)
+
+ 
+пример тела запроса есть выше
+
+
+
+
 ***
 ## Пользователи
 ### Добавить пользователя   
