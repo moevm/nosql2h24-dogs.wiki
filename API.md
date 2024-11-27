@@ -223,6 +223,12 @@ POST /api/events
 DELETE /api/events/{id}  
 ![image](https://github.com/user-attachments/assets/a099eee6-cb0b-4142-bbd6-e8792a273998)
 
+### Получение лайков [комментариев/остального]    
+GET /api/events/likes[comments/notifications]/{id}    
+![image](https://github.com/user-attachments/assets/5f9b0616-3df3-4991-ad34-0451b8a88ef2)
+![image](https://github.com/user-attachments/assets/8c426b74-194e-4086-9079-beee21023ac0)
+
+
 ***
 ## Комментарии
 ### Добавление комментария
