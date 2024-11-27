@@ -225,8 +225,12 @@ DELETE /api/events/{id}
 
 ### Получение лайков [комментариев/остального]    
 GET /api/events/likes[comments/notifications]/{id}    
-![image](https://github.com/user-attachments/assets/5f9b0616-3df3-4991-ad34-0451b8a88ef2)
-![image](https://github.com/user-attachments/assets/8c426b74-194e-4086-9079-beee21023ac0)
+лайки показывают, какие лайки поставили/убрали ему
+![image](https://github.com/user-attachments/assets/8c426b74-194e-4086-9079-beee21023ac0)    
+комментарии показывают ответы на комментарии пользователя
+![image](https://github.com/user-attachments/assets/4a512ce2-3ff4-4d3d-97a6-c76067e13f24)    
+остальные уведомления показывают сейчас комментарии, которые оставили к любимым породам (пользователю интересно, что там обсуждают про его любимую породу). Возможно, сюда ещё что-то добавлю.
+![image](https://github.com/user-attachments/assets/f7b38ae2-93e6-43c8-b8d6-fdc6bff244ad)    
 
 
 ***
