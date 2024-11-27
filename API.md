@@ -196,6 +196,15 @@ PUT /api/users/addFavorite/{name}/{breedId}
 PUT /api/users/removeFavorite/{name}/{breedId}    
 ![image](https://github.com/user-attachments/assets/e1414831-91e9-42dd-a38c-0efa3f2072da)
 
+## Редактировать возраст[хэшПароля/фото]
+PUT /api/users/age[passwordHash/image]/{age[passwordHash/image]}/{userId}   
+Если всё хорошо, то вернётся статус 200, иначе вернётся ошибка    
+![image](https://github.com/user-attachments/assets/fa903fed-fe5f-496a-a150-b715e709b006)
+![image](https://github.com/user-attachments/assets/b271d4c1-bbd6-4b41-a23b-58dcb637086e)
+![image](https://github.com/user-attachments/assets/07504b07-e1b4-4ee3-a8b6-560cfce7c528)
+![image](https://github.com/user-attachments/assets/d8e78d9a-0675-4550-bb7e-539c0295222f)
+
+
 ***
 ## События
 ### Получение всех событий
