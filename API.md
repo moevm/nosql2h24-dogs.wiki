@@ -252,7 +252,8 @@ POST /api/comments
 
 ###Получение комментария по породе
 GET /api/comments/byBreed/{breedId}    
-
+![image](https://github.com/user-attachments/assets/e22125c4-04b1-41c9-99d0-c08f0f85d695)
+Если нет комментариев - пустой список    
 ![image](https://github.com/user-attachments/assets/cb297c99-231a-4242-8f3f-a48743739c35)
 
 Если порода не найдена, то ничего не возвращает (могу кидать ошибку, если так будет удобнее)    
