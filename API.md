@@ -250,6 +250,15 @@ POST /api/comments
 }   
 возвращает id, который присвоен добавленному комментария (или null, если не удалось добавить комментарий)
 
+###Получение комментария по породе
+GET /api/comments/byBreed/{breedId}    
+
+![image](https://github.com/user-attachments/assets/cb297c99-231a-4242-8f3f-a48743739c35)
+
+Если порода не найдена, то ничего не возвращает (могу кидать ошибку, если так будет удобнее)    
+![image](https://github.com/user-attachments/assets/94e948eb-5589-451b-b144-71a06e82370b)
+
+
 ### Добавить лайк
 PUT /api/comments/like/{userId}/{breedId}/{commentId}  
 ![image](https://github.com/user-attachments/assets/07404a45-852c-42ec-a501-063932878f80)
