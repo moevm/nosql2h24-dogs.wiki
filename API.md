@@ -1,7 +1,7 @@
 ## ПОРОДЫ
 ### Получение всех пород
 GET /api/breeds  
-![image](https://github.com/user-attachments/assets/e828cd6b-5ec6-43e3-b525-47eb8440bec5)
+![image](https://github.com/user-attachments/assets/e828cd6b-5ec6-43e3-b525-47eb8440bec5)    
 
 ### Получения одной породы
 GET /api/breeds/{userId}  
@@ -10,7 +10,7 @@ GET /api/breeds/{userId}
 
 ### Получение краткой информации обо всех породах
 GET /api/breeds/info  
-![image](https://github.com/user-attachments/assets/2c68b4f5-e747-49ea-8ddd-62fb3c995b0d)
+![image](https://github.com/user-attachments/assets/2c68b4f5-e747-49ea-8ddd-62fb3c995b0d)    
 
 
 ### Получение краткой информации об одной породе
@@ -76,7 +76,7 @@ int lifeSpanMax - максимум lifeSpan
 
 ### фильтрация через body 
 POST /api/breeds/bodySearch   
-![image](https://github.com/user-attachments/assets/acc0b4f5-1369-4a26-a733-ba69c52df6a5)
+![image](https://github.com/user-attachments/assets/acc0b4f5-1369-4a26-a733-ba69c52df6a5)    
 
 формат тела запроса:   
 {   
@@ -159,7 +159,7 @@ POST /api/breeds/bodySearch/{breedsPerPages}/{pageNumber}
       
 ### Запрос количества страниц для пагинации
 POST /api/breeds/bodySearch/{breedsPerPages}   
-![image](https://github.com/user-attachments/assets/695e8a9f-67d0-4058-9606-b9dab87e21aa)
+![image](https://github.com/user-attachments/assets/695e8a9f-67d0-4058-9606-b9dab87e21aa)    
 
  
 пример тела запроса есть выше
@@ -176,7 +176,7 @@ POST /api/users
 
 ### Проверить данные пользователя 
 GET /api/users/{name}/{passwordHash}    
-![image](https://github.com/user-attachments/assets/cc2f2810-b31a-40bb-99de-b1ec5d04efea)
+![image](https://github.com/user-attachments/assets/cc2f2810-b31a-40bb-99de-b1ec5d04efea)    
 ![image](https://github.com/user-attachments/assets/ebc8ca8b-98c8-4ca0-aa41-27582234fba4)   
  при верных данных пользователя выдаются его данные, при неверных данных пользователя сервер выдаст ошибку
 
@@ -186,42 +186,42 @@ PUT /api/users/toAdmin/{name}
 
 ## Сделать пользователя не админом
 PUT /api/users/toUser/{name}     
-![image](https://github.com/user-attachments/assets/93afebe0-6579-4584-8bb1-a49384b9ba3c)
+![image](https://github.com/user-attachments/assets/93afebe0-6579-4584-8bb1-a49384b9ba3c)    
   
 ## Добавить любимую породу
 PUT /api/users/addFavorite/{name}/{breedId}    
-![image](https://github.com/user-attachments/assets/6a845c49-9f14-4178-9331-1768f73b98fe)
+![image](https://github.com/user-attachments/assets/6a845c49-9f14-4178-9331-1768f73b98fe)    
 
 ## Удалить любимую породу
 PUT /api/users/removeFavorite/{name}/{breedId}    
-![image](https://github.com/user-attachments/assets/e1414831-91e9-42dd-a38c-0efa3f2072da)
+![image](https://github.com/user-attachments/assets/e1414831-91e9-42dd-a38c-0efa3f2072da)    
 
 ## Редактировать возраст[хэшПароля/фото]
 PUT /api/users/age[passwordHash/image]/{age[passwordHash/image]}/{userId}   
 Если всё хорошо, то вернётся статус 200, иначе вернётся ошибка    
-![image](https://github.com/user-attachments/assets/fa903fed-fe5f-496a-a150-b715e709b006)
-![image](https://github.com/user-attachments/assets/b271d4c1-bbd6-4b41-a23b-58dcb637086e)
-![image](https://github.com/user-attachments/assets/07504b07-e1b4-4ee3-a8b6-560cfce7c528)
-![image](https://github.com/user-attachments/assets/d8e78d9a-0675-4550-bb7e-539c0295222f)
+![image](https://github.com/user-attachments/assets/fa903fed-fe5f-496a-a150-b715e709b006)    
+![image](https://github.com/user-attachments/assets/b271d4c1-bbd6-4b41-a23b-58dcb637086e)    
+![image](https://github.com/user-attachments/assets/07504b07-e1b4-4ee3-a8b6-560cfce7c528)    
+![image](https://github.com/user-attachments/assets/d8e78d9a-0675-4550-bb7e-539c0295222f)    
 
 
 ***
 ## События
 ### Получение всех событий
 GET /api/events  
-![image](https://github.com/user-attachments/assets/3182e49d-fdd5-4389-aa9a-62d27623bb66)
+![image](https://github.com/user-attachments/assets/3182e49d-fdd5-4389-aa9a-62d27623bb66)    
 
 ### получение всех событий по пользователю 
 GET /api/events/{id}  
-![image](https://github.com/user-attachments/assets/2bac9382-500f-41d5-83e8-0ecead7b9316)
+![image](https://github.com/user-attachments/assets/2bac9382-500f-41d5-83e8-0ecead7b9316)    
 
 ### Добавление события
 POST /api/events  
-![image](https://github.com/user-attachments/assets/069e138f-d2ba-4f18-95c3-b15695e9f235)
+![image](https://github.com/user-attachments/assets/069e138f-d2ba-4f18-95c3-b15695e9f235)    
 
 ### Удаление события
 DELETE /api/events/{id}  
-![image](https://github.com/user-attachments/assets/a099eee6-cb0b-4142-bbd6-e8792a273998)
+![image](https://github.com/user-attachments/assets/a099eee6-cb0b-4142-bbd6-e8792a273998)    
 
 ### Получение лайков [комментариев/остального]    
 GET /api/events/likes[comments/notifications]/{id}    
@@ -238,9 +238,9 @@ GET /api/events/likes[comments/notifications]/{id}
 ### Добавление комментария
 POST /api/comments
 
-![image](https://github.com/user-attachments/assets/ec915308-5cf3-4d1e-908c-2a94bcb648a9)
-![image](https://github.com/user-attachments/assets/29ce8ce7-944b-41d0-acc6-8e39a21f7dc9)
-![image](https://github.com/user-attachments/assets/e9c3bf66-c4ad-4240-8e50-5bf8d85a8cd2)
+![image](https://github.com/user-attachments/assets/ec915308-5cf3-4d1e-908c-2a94bcb648a9)    
+![image](https://github.com/user-attachments/assets/29ce8ce7-944b-41d0-acc6-8e39a21f7dc9)    
+![image](https://github.com/user-attachments/assets/e9c3bf66-c4ad-4240-8e50-5bf8d85a8cd2)    
 
 {   
     "userId":"Sasha", - id автора комментария   
@@ -248,38 +248,38 @@ POST /api/comments
     "text":"reply from postman", - текст комментария   
     "parentCommentId":"-204672733" - id комментария-родителя. Если нет родителя, то не надо указывать  
 }   
-возвращает id, который присвоен добавленному комментария (или null, если не удалось добавить комментарий)
+возвращает id, который присвоен добавленному комментария (или null, если не удалось добавить комментарий)    
 
 ### Получение комментария по породе
 GET /api/comments/byBreed/{breedId}    
-![image](https://github.com/user-attachments/assets/e22125c4-04b1-41c9-99d0-c08f0f85d695)
+![image](https://github.com/user-attachments/assets/e22125c4-04b1-41c9-99d0-c08f0f85d695)    
 Если нет комментариев - пустой список    
-![image](https://github.com/user-attachments/assets/cb297c99-231a-4242-8f3f-a48743739c35)
+![image](https://github.com/user-attachments/assets/cb297c99-231a-4242-8f3f-a48743739c35)    
 
-Если порода не найдена, то ничего не возвращает (могу кидать ошибку, если так будет удобнее)    
-![image](https://github.com/user-attachments/assets/94e948eb-5589-451b-b144-71a06e82370b)
+Если порода не найдена, то ничего не возвращает (могу кидать ошибку, если так будет удобнее)        
+![image](https://github.com/user-attachments/assets/94e948eb-5589-451b-b144-71a06e82370b)    
 
 
 ### Добавить лайк
 PUT /api/comments/like/{userId}/{breedId}/{commentId}  
-![image](https://github.com/user-attachments/assets/07404a45-852c-42ec-a501-063932878f80)
-![image](https://github.com/user-attachments/assets/53d596f2-9f69-4f40-91f3-8da1cdee61b2)
+![image](https://github.com/user-attachments/assets/07404a45-852c-42ec-a501-063932878f80)    
+![image](https://github.com/user-attachments/assets/53d596f2-9f69-4f40-91f3-8da1cdee61b2)    
 
 Вернёт статус 200, если всё хорошо, и 404, если что-то не получилось
 
 ### убрать лайк
 PUT /api/comments/remove-like/{userId}/{breedId}/{commentId}  
 
-![image](https://github.com/user-attachments/assets/7b59f3a8-bc39-478d-b1eb-b5c9117fa63d)
+![image](https://github.com/user-attachments/assets/7b59f3a8-bc39-478d-b1eb-b5c9117fa63d)    
 
-![image](https://github.com/user-attachments/assets/bb94df09-03a9-4b3c-8c31-10c013012309)
+![image](https://github.com/user-attachments/assets/bb94df09-03a9-4b3c-8c31-10c013012309)    
 
 
 Вернёт статус 200, если всё хорошо, и 404, если что-то не получилось
 
 В events всё записывается автоматически   
-![image](https://github.com/user-attachments/assets/99b28005-98d0-4968-8ada-4e7aa76399d4)
-![image](https://github.com/user-attachments/assets/d0e531aa-8239-4ca5-a153-3e8de7db69b2)
+![image](https://github.com/user-attachments/assets/99b28005-98d0-4968-8ada-4e7aa76399d4)    
+![image](https://github.com/user-attachments/assets/d0e531aa-8239-4ca5-a153-3e8de7db69b2)    
 
 ***
 ## импорт и экспорт
@@ -294,7 +294,7 @@ POST /api/import
 }
 Приходит ответ 200, если всё хорошо    
 
-![image](https://github.com/user-attachments/assets/397cfe3b-1103-4e78-b27d-ca27b07c0b9d)
+![image](https://github.com/user-attachments/assets/397cfe3b-1103-4e78-b27d-ca27b07c0b9d)    
 ВАЖНО: пример можно получить с помощью экпорта - выхход на экспорте = входу на импорте
 Пример запроса: 
 {
@@ -562,5 +562,5 @@ POST /api/import
 ### экспорт
 
 GET /api/export
-![image](https://github.com/user-attachments/assets/5c38559f-ad0c-47cd-a4e3-151be0e63ef1) 
+![image](https://github.com/user-attachments/assets/5c38559f-ad0c-47cd-a4e3-151be0e63ef1)     
 пример ответа выше в экспорте     
