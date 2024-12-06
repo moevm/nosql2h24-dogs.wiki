@@ -224,13 +224,14 @@ DELETE /api/events/{id}
 ![image](https://github.com/user-attachments/assets/a099eee6-cb0b-4142-bbd6-e8792a273998)    
 
 ### Получение лайков [комментариев/остального]    
-GET /api/events/likes[comments/notifications]/{id}    
-лайки показывают, какие лайки поставили/убрали ему
-![image](https://github.com/user-attachments/assets/8c426b74-194e-4086-9079-beee21023ac0)    
-комментарии показывают ответы на комментарии пользователя
-![image](https://github.com/user-attachments/assets/4a512ce2-3ff4-4d3d-97a6-c76067e13f24)    
-остальные уведомления показывают сейчас комментарии, которые оставили к любимым породам (пользователю интересно, что там обсуждают про его любимую породу). Возможно, сюда ещё что-то добавлю.
-![image](https://github.com/user-attachments/assets/f7b38ae2-93e6-43c8-b8d6-fdc6bff244ad)    
+GET /api/events/likes[reply/breed_comments]/{id}    
+лайки показывают, какие лайки поставили/убрали ему    
+![image](https://github.com/user-attachments/assets/9241580c-d126-463f-96fb-306199abf456)   
+реплаи показывают ответы на комментарии пользователя      
+![image](https://github.com/user-attachments/assets/26e2913e-efc7-4e49-9988-2c5d3732dbc6)     
+комментарии к породам показывают комменатрии, которые оставили к любимым породам (пользователю интересно, что там обсуждают про его любимую породу)     
+![image](https://github.com/user-attachments/assets/0fd4e0ae-f142-4eb1-9e7e-dce36fa8e746)   
+  
 
 
 ***
