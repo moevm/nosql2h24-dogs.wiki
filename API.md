@@ -226,11 +226,11 @@ DELETE /api/events/{id}
 ### Получение лайков [комментариев/остального]    
 GET /api/events/likes[reply/breed_comments]/{id}    
 лайки показывают, какие лайки поставили/убрали ему    
-![image](https://github.com/user-attachments/assets/9241580c-d126-463f-96fb-306199abf456)   
+![image](https://github.com/user-attachments/assets/1f03e538-6c3e-4354-9ff1-d2636e5380ce)   
 реплаи показывают ответы на комментарии пользователя      
-![image](https://github.com/user-attachments/assets/26e2913e-efc7-4e49-9988-2c5d3732dbc6)     
+![image](https://github.com/user-attachments/assets/85caf4ab-3759-45e0-b416-e131701dbfd9)     
 комментарии к породам показывают комменатрии, которые оставили к любимым породам (пользователю интересно, что там обсуждают про его любимую породу)     
-![image](https://github.com/user-attachments/assets/0fd4e0ae-f142-4eb1-9e7e-dce36fa8e746)   
+![image](https://github.com/user-attachments/assets/9212e634-cfbb-4657-adae-bf6afb081da7)   
   
 
 
