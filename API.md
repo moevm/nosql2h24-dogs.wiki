@@ -158,9 +158,10 @@ POST /api/breeds/bodySearch/{breedsPerPages}/{pageNumber}
 пример тела запроса есть выше
       
 ### Запрос количества страниц для пагинации
-POST /api/breeds/bodySearch/{breedsPerPages}   
-![image](https://github.com/user-attachments/assets/695e8a9f-67d0-4058-9606-b9dab87e21aa)    
-
+POST /api/breeds/bodySearch/{breedsPerPages} 
+возвращается количество страниц и число пород, найденных по фильтру  
+![image](https://github.com/user-attachments/assets/491a81fa-c1e4-4373-b306-7b2a48c62551)    
+    
  
 пример тела запроса есть выше
 
